@@ -5,6 +5,126 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PromoPlim | Ofertas e Achadinhos</title>
 <meta name="description" content="Entre nos grupos do PromoPlim no Telegram e no WhatsApp e receba ofertas e achadinhos todos os dias.">
+<style>
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #20202b;
+  background: #fff6e9;
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 16px;
+  padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse at 12% 0%, #ffdaa4 0%, transparent 54%),
+    radial-gradient(ellipse at 100% 100%, #ffe6c7 0%, transparent 50%),
+    #fff8ef;
+}
+main {
+  width: 100%;
+  max-width: 30rem;
+  min-width: 0;
+  margin: auto;
+  padding: clamp(1.125rem, 5vw, 2.5rem);
+  text-align: center;
+  background: #fff;
+  border: 1px solid #f0e2d3;
+  border-top: 5px solid #ee791d;
+  border-radius: clamp(1.25rem, 5vw, 2rem);
+  box-shadow: 0 6px 18px #7436040a, 0 24px 64px #74360414;
+}
+h1 {
+  margin: 0 0 .75rem;
+  color: #a63b08;
+  font-size: clamp(2rem, 9vw, 3.25rem);
+  font-weight: 850;
+  line-height: 1.1;
+  letter-spacing: -.055em;
+  overflow-wrap: anywhere;
+}
+p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+main > p:first-of-type {
+  max-width: 24rem;
+  margin: 0 auto clamp(1.5rem, 6vw, 2rem);
+  color: #5c5753;
+  text-wrap: pretty;
+}
+#telegram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 3.75rem;
+  padding: .95rem 1rem;
+  border: 1px solid #075985;
+  border-radius: 1rem;
+  background: #086b9f;
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 5px 14px #086b9f26;
+  transition: background-color .18s ease, box-shadow .18s ease, transform .18s ease;
+  -webkit-tap-highlight-color: #ffffff33;
+}
+#telegram:focus-visible {
+  outline: 3px solid #075985;
+  outline-offset: 4px;
+}
+#telegram:active {
+  transform: translateY(1px);
+  background: #075985;
+  box-shadow: none;
+}
+#whatsapp {
+  margin-top: .85rem;
+  padding: .9rem .85rem;
+  border: 1px dashed #c7d2cb;
+  border-radius: 1rem;
+  background: #f4f8f5;
+  color: #4c6355;
+  font-size: .9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+@media (hover: hover) and (pointer: fine) {
+  #telegram:hover {
+    background: #075985;
+    box-shadow: 0 8px 20px #086b9f33;
+    transform: translateY(-1px);
+  }
+}
+@media (max-width: 359px) {
+  body {
+    padding: 12px;
+    padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  }
+  main { padding: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #telegram { transition: none; }
+  #telegram:hover, #telegram:active { transform: none; }
+}
+@media (forced-colors: active) {
+  main { border: 1px solid CanvasText; }
+  #telegram { border: 2px solid LinkText; }
+  #whatsapp { border-color: GrayText; }
+}
+</style>
 </head>
 <body>
 <main>
