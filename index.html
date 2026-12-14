@@ -105,6 +105,13 @@ h1 .plim { white-space: nowrap; }
 @keyframes chega { from { opacity: 0; transform: translateY(-8px) rotate(-2deg); } }
 figcaption { max-width: 340px; margin-top: 16px; font-size: .875rem; color: var(--t2); }
 
+/* Cena do Canva só no celular: imagem de fundo dentro do @media, então o computador nem baixa o arquivo. */
+.cena { display: none; }
+@media (max-width: 859px) {
+  .cena { display: block; height: 200px; margin: 0 -24px 16px; background: url("cena.jpg") 72% 60% / cover no-repeat;
+    -webkit-mask-image: linear-gradient(transparent, #000 16%, #000 72%, transparent); mask-image: linear-gradient(transparent, #000 16%, #000 72%, transparent); }
+}
+
 /* Seções */
 section { margin-top: 80px; }
 h2 { font-size: clamp(1.75rem, 6vw, 2.25rem); font-weight: 500; line-height: 1.15; letter-spacing: -.02em; }
@@ -157,6 +164,7 @@ details p { padding: 0 20px 20px; }
 
 <div class="hero">
 <div>
+<div class="cena" role="img" aria-label="Celular com a estrela do plim acesa ao lado de uma sacola de papel e uma caixa de entrega"></div>
 <h1>Promo boa <span class="plim">faz plim<svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg></span></h1>
 <p class="chamada">Promoções de produtos no seu celular, de graça. Antes de cada post de produto, a gente confere o preço de novo na loja.</p>
 <div class="acoes">
@@ -195,7 +203,7 @@ details p { padding: 0 20px 20px; }
 <li><h3>Abre a página da loja</h3><p>O link leva direto pra página do produto.</p></li>
 <li><h3>Confere e compra lá</h3><p>Olha o preço e os detalhes antes de pagar.</p></li>
 </ol>
-<p class="nota">O preço pode mudar depois do post, e cupons podem esgotar rápido. Olha tudo na loja antes de pagar.</p>
+<p class="nota">O preço pode mudar depois do post, e cupons podem esgotar, então seja rápido.</p>
 <div class="acoes meio">
 <a class="botao" href="whatsapp/">Entrar no grupo do WhatsApp</a>
 <div class="sob"><a class="telegram" href="https://t.me/PromoPlim">Prefiro o Telegram</a></div>
