@@ -1,13 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PromoPlim | Promos e Ofertas</title>
-<meta name="description" content="Promo boa faz plim. Entra no grupo e recebe no celular só o que vale o clique.">
+<meta name="description" content="Promo boa faz plim. Ofertas com o preço conferido antes de cada post, direto no seu celular. Grátis.">
 <meta name="theme-color" content="#ffefb0">
 <meta property="og:title" content="PromoPlim | Promos e Ofertas">
-<meta property="og:description" content="Promo boa faz plim. Entra no grupo e recebe no celular só o que vale o clique.">
+<meta property="og:description" content="Promo boa faz plim. Ofertas com o preço conferido antes de cada post, direto no seu celular. Grátis.">
 <meta property="og:image" content="https://promoplim.github.io/icone.jpg?v=2">
 <link rel="icon" href="icone.jpg?v=2">
 <style>
@@ -17,6 +17,7 @@
   --roxo: #9044fd;
   --roxo-escuro: #5a16c8;
   --tinta: #2c1250;
+  --verde: #107a44;
   font-family: ui-rounded, "SF Pro Rounded", "Segoe UI", Roboto, Arial, sans-serif;
   color: var(--tinta);
   background: var(--creme);
@@ -24,11 +25,11 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; line-height: 1.45; }
-h1, h2, h3, p, ul { margin: 0; padding: 0; }
+h1, h2, h3, p, ol, ul { margin: 0; padding: 0; }
 main {
-  max-width: 1020px;
+  max-width: 1040px;
   margin: 0 auto;
-  padding: max(20px, env(safe-area-inset-top)) max(22px, env(safe-area-inset-right)) 40px max(22px, env(safe-area-inset-left));
+  padding: max(20px, env(safe-area-inset-top)) max(22px, env(safe-area-inset-right)) 48px max(22px, env(safe-area-inset-left));
 }
 
 /* A arte tem margem larga e o mesmo fundo da página: o recorte mostra só o desenho, sem moldura. */
@@ -36,7 +37,7 @@ main {
 .marca img { position: absolute; width: 224px; height: 224px; left: -72px; top: -38px; max-width: none; }
 
 h1 {
-  margin: 14px 0 10px;
+  margin: 14px 0 12px;
   font-size: clamp(2.6rem, 12.4vw, 4.6rem);
   font-weight: 800;
   line-height: .98;
@@ -52,99 +53,150 @@ h1 .estrela { position: absolute; width: .55em; height: .55em; left: 103%; top: 
   60% { transform: scale(1.35) rotate(12deg); opacity: 1; }
   to { transform: none; opacity: 1; }
 }
-.chamada { max-width: 30ch; font-size: clamp(1.125rem, 4.8vw, 1.35rem); font-weight: 500; }
+.chamada { max-width: 30ch; font-size: clamp(1.125rem, 4.8vw, 1.375rem); font-weight: 500; }
 
-.botoes { display: grid; gap: 12px; max-width: 420px; margin: 24px 0 12px; }
+.entrar { max-width: 420px; margin: 24px 0 0; }
 .botao {
   display: flex;
   align-items: center;
   gap: 14px;
-  min-height: 62px;
-  padding: 14px 20px;
+  min-height: 64px;
+  padding: 14px 22px;
   border-radius: 18px;
+  background: var(--verde);
   color: #fff;
-  font-size: 1.125rem;
+  font-size: 1.1875rem;
   font-weight: 700;
   text-decoration: none;
-  box-shadow: 0 4px 0 rgb(44 18 80 / .28);
+  box-shadow: 0 4px 0 rgb(44 18 80 / .3);
   transition: transform .12s, box-shadow .12s, background .12s;
 }
-.botao::before { content: ""; flex: 0 0 28px; height: 28px; background: currentColor; -webkit-mask: var(--icone) center / contain no-repeat; mask: var(--icone) center / contain no-repeat; }
-#whatsapp { background: #107a44; --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z'/%3E%3C/svg%3E"); }
-#telegram { background: #0b73a3; --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M23.2 2.1 19.6 21c-.27 1.33-1 1.65-2.02 1.03l-5.5-4.06-2.65 2.55c-.3.3-.55.55-1.12.55l.4-5.6L18.9 6.1c.45-.4-.1-.62-.7-.22L5.61 13.8.2 12.1c-1.18-.37-1.2-1.18.25-1.75L21.6 2.2c.98-.36 1.84.23 1.6-.1Z'/%3E%3C/svg%3E"); }
-.botao:active { transform: translateY(3px); box-shadow: 0 1px 0 rgb(44 18 80 / .28); }
-a:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
-@media (hover: hover) and (pointer: fine) {
-  #whatsapp:hover { background: #0c6538; }
-  #telegram:hover { background: #085d85; }
-}
+.botao::before { content: ""; flex: 0 0 28px; height: 28px; background: currentColor; -webkit-mask: var(--icone) center / contain no-repeat; mask: var(--icone) center / contain no-repeat; --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z'/%3E%3C/svg%3E"); }
+.botao:active { transform: translateY(3px); box-shadow: 0 1px 0 rgb(44 18 80 / .3); }
+.outro { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; margin-top: 14px; }
+.telegram { display: inline-flex; align-items: center; gap: 8px; padding: 8px 0; color: #0b5f86; font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.telegram::before { content: ""; width: 20px; height: 20px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M23.2 2.1 19.6 21c-.27 1.33-1 1.65-2.02 1.03l-5.5-4.06-2.65 2.55c-.3.3-.55.55-1.12.55l.4-5.6L18.9 6.1c.45-.4-.1-.62-.7-.22L5.61 13.8.2 12.1c-1.18-.37-1.2-1.18.25-1.75L21.6 2.2c.98-.36 1.84.23 1.6-.1Z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M23.2 2.1 19.6 21c-.27 1.33-1 1.65-2.02 1.03l-5.5-4.06-2.65 2.55c-.3.3-.55.55-1.12.55l.4-5.6L18.9 6.1c.45-.4-.1-.62-.7-.22L5.61 13.8.2 12.1c-1.18-.37-1.2-1.18.25-1.75L21.6 2.2c.98-.36 1.84.23 1.6-.1Z'/%3E%3C/svg%3E") center / contain no-repeat; }
+.gratis { font-size: .9375rem; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) { .botao:hover { background: #0c6538; } }
 
-.exemplo { margin-top: 44px; padding: 24px 20px 28px; border-radius: 26px; background: var(--roxo-escuro); }
-h2 { font-size: 1.5rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
-.exemplo h2 { color: var(--creme); }
-.exemplo > p { margin: 4px 0 18px; color: #e8d9ff; }
-.balao { position: relative; max-width: 400px; padding: 12px 16px 14px; border-radius: 4px 18px 18px; background: #fff; }
-.balao::before { content: ""; position: absolute; left: -10px; top: 0; border: solid transparent; border-width: 0 0 14px 12px; border-top: 0; border-right: 12px solid #fff; border-left: 0; }
-.balao b { color: var(--roxo-escuro); }
-.balao .nome { font-size: .9375rem; font-weight: 700; color: var(--roxo-escuro); }
-.balao .gancho { margin: 6px 0 12px; font-weight: 700; line-height: 1.35; }
+/* A tela de conversa é a prova: um post de verdade, do jeito que chega. */
+.tela { margin-top: 44px; max-width: 400px; border-radius: 28px; overflow: hidden; background: #efe6d2; box-shadow: 0 0 0 6px var(--tinta); }
+.topo { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: var(--roxo-escuro); color: #fff; }
+.topo img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; background: var(--creme); }
+.topo p { font-weight: 700; line-height: 1.2; }
+.topo small { display: block; font-weight: 400; color: #e3d4ff; }
+.conversa { padding: 18px 12px 16px; }
+.aviso { width: fit-content; margin: 0 auto 14px; padding: 4px 12px; border-radius: 8px; background: #fff5d6; font-size: .8125rem; color: #5b4a2e; }
+.balao { position: relative; margin-left: 8px; padding: 6px 6px 10px; border-radius: 4px 16px 16px; background: #fff; font-size: .9375rem; line-height: 1.4; box-shadow: 0 1px 1px rgb(0 0 0 / .12); }
+.balao::before { content: ""; position: absolute; left: -9px; top: 0; border-top: 12px solid #fff; border-left: 10px solid transparent; }
+.foto { display: grid; place-items: center; aspect-ratio: 16 / 10; margin-bottom: 8px; border-radius: 12px; background: linear-gradient(160deg, #f6eddc, #e7d9bd); font-size: 3.5rem; }
+.balao p { padding: 0 6px; }
+.balao .gancho { font-weight: 700; }
+.balao .titulo { margin: 4px 0; }
 .balao s { color: #6a5a80; }
-.balao .valor { font-size: 1.25rem; white-space: nowrap; }
+.balao .valor { font-size: 1.125rem; color: var(--roxo-escuro); white-space: nowrap; }
+.balao .link { margin-top: 6px; color: #0b6aa8; }
+.balao .link span { text-decoration: underline; }
+.so-admins { padding: 12px 16px; background: #f7f2e6; font-size: .8125rem; text-align: center; color: #5b4a2e; }
+.legenda { max-width: 400px; margin-top: 12px; font-size: .875rem; color: #5b4a70; }
 
-.regras { display: grid; gap: 22px; margin: 44px 0; list-style: none; }
-.regras li { display: grid; grid-template-columns: 26px 1fr; align-content: start; gap: 2px 12px; }
-.regras .estrela { width: 26px; height: 26px; }
-h3 { font-size: 1.1875rem; font-weight: 800; letter-spacing: -.01em; }
-.regras p { grid-column: 2; max-width: 34ch; }
+section { margin-top: 56px; }
+h2 { font-size: clamp(1.5rem, 6vw, 1.875rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.15; color: var(--roxo-escuro); }
 
-.convite { padding-top: 28px; border-top: 2px solid rgb(90 22 200 / .25); }
-.convite h2 { max-width: 20ch; }
-.convite a { display: inline-block; margin-top: 10px; padding: 10px 0; font-size: 1.125rem; font-weight: 700; color: var(--roxo-escuro); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.passos { display: grid; gap: 18px; margin-top: 20px; list-style: none; counter-reset: passo; }
+.passos li { display: grid; grid-template-columns: 44px 1fr; gap: 2px 14px; counter-increment: passo; }
+.passos li::before { content: counter(passo); grid-row: span 2; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--roxo); color: #fff; font-size: 1.25rem; font-weight: 800; }
+h3 { font-size: 1.1875rem; font-weight: 800; letter-spacing: -.01em; padding-top: 9px; }
+.passos p, .duvidas p { max-width: 36ch; }
+.nota { margin-top: 18px; max-width: 46ch; font-weight: 600; }
 
-@media (min-width: 820px) {
-  main { display: grid; grid-template-columns: 1fr 400px; column-gap: 72px; align-items: center; padding-top: 44px; }
-  .exemplo { margin-top: 0; padding: 32px 30px 38px; }
-  .regras { grid-column: 1 / -1; grid-template-columns: repeat(3, 1fr); margin: 60px 0 48px; }
-  .convite { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
-  .convite h2 { max-width: none; }
-  .convite a { margin-top: 0; white-space: nowrap; }
+.duvidas { display: grid; gap: 10px; margin-top: 20px; }
+details { border-radius: 16px; background: #fff7d6; box-shadow: inset 0 0 0 2px rgb(90 22 200 / .18); }
+summary { display: flex; align-items: center; gap: 12px; padding: 16px 18px; font-size: 1.0625rem; font-weight: 700; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary .estrela { flex: 0 0 22px; height: 22px; transition: transform .2s; }
+details[open] summary .estrela { transform: rotate(45deg); }
+details p { padding: 0 18px 18px 52px; }
+
+.fim { padding: 28px 22px; border-radius: 28px; background: var(--roxo-escuro); color: #fff; }
+.fim h2 { color: var(--creme); }
+.fim .botao { margin-top: 18px; max-width: 420px; }
+.fim .convite { margin-top: 26px; padding-top: 20px; border-top: 2px solid rgb(255 239 176 / .3); }
+.fim .convite a { display: inline-block; padding: 8px 0; color: var(--creme); font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+
+@media (min-width: 860px) {
+  .hero { display: grid; grid-template-columns: 1fr 380px; column-gap: 72px; align-items: center; padding-top: 24px; }
+  .tela, .legenda { margin-top: 0; }
+  .prova { grid-row: span 1; }
+  .passos { grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .duvidas { grid-template-columns: repeat(3, 1fr); align-items: start; }
+  .fim { display: grid; grid-template-columns: 1fr auto; column-gap: 40px; align-items: center; padding: 40px; }
+  .fim .botao { margin-top: 0; min-width: 340px; }
+  .fim .convite { grid-column: 1 / -1; display: flex; gap: 20px; align-items: center; }
 }
-@media (prefers-reduced-motion: reduce) { h1 .estrela { animation: none; } .botao { transition: none; } }
-@media (forced-colors: active) { .botao, .balao { border: 2px solid; } }
+@media (prefers-reduced-motion: reduce) { h1 .estrela { animation: none; } .botao, summary .estrela { transition: none; } }
+@media (forced-colors: active) { .botao, .tela, details { border: 2px solid; } }
 </style>
 </head>
 <body>
 <main>
+<div class="hero">
 <header>
 <div class="marca"><img src="icone.jpg?v=2" alt="PromoPlim, promos e ofertas" width="224" height="224"></div>
 <h1>Promo <span class="boa">boa<svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg></span> faz plim.</h1>
-<p class="chamada">Entra no grupo e recebe no celular só o que vale o clique.</p>
-<div class="botoes">
-<a class="botao" id="whatsapp" href="https://chat.whatsapp.com/GCkVsDWn8HjEvYkqYY0QRl">Entrar pelo WhatsApp</a>
-<a class="botao" id="telegram" href="https://t.me/PromoPlim">Entrar pelo Telegram</a>
+<p class="chamada">Ofertas com o preço conferido antes de cada post, direto no seu celular.</p>
+<div class="entrar">
+<a class="botao" href="whatsapp/">Entrar no grupo do WhatsApp</a>
+<div class="outro">
+<p class="gratis">Grátis. Só a gente posta. Sai quando quiser.</p>
+<a class="telegram" href="https://t.me/PromoPlim">Prefiro o Telegram</a>
 </div>
-<p>Grátis e sem cadastro.</p>
+</div>
 </header>
 
-<section class="exemplo">
-<h2>É assim que chega</h2>
-<p>Exemplo de post</p>
+<div class="prova">
+<div class="tela" role="img" aria-label="Exemplo de post no grupo: Cozinha compacta Arizona Glam com 57% de desconto, de R$ 1.294,00 por R$ 559,99, com o link para comprar.">
+<div class="topo"><img src="icone.jpg?v=2" alt="" width="38" height="38"><p>PromoPlim | Promos e Ofertas<small>grupo</small></p></div>
+<div class="conversa">
+<p class="aviso">10 de dezembro</p>
 <div class="balao">
-<p class="nome">PromoPlim</p>
+<div class="foto" aria-hidden="true">🏠</div>
 <p class="gancho">COZINHA COMPACTA ARIZONA GLAM COM 57% DE DESCONTO&nbsp;🏠</p>
-<p>💸 De <s>R$ 1.294,00</s> por <b class="valor">R$ 559,99</b></p>
+<p class="titulo">✅ <b>Cozinha Compacta Arizona Glam Com Armário E Balcão</b></p>
+<p>💸 De <s>R$ 1.294,00</s> por <b class="valor">R$ 559,99</b> (57% OFF)</p>
+<p class="link">🛒 <span>Toca aqui pra comprar</span></p>
+</div>
+</div>
+<p class="so-admins">Só os administradores podem mandar mensagens</p>
+</div>
+<p class="legenda">Post de verdade, de 10/12 (no grupo, a foto do produto vem junto). O preço já pode ter mudado.</p>
+</div>
+</div>
+
+<section>
+<h2>Como aproveitar uma promo</h2>
+<ol class="passos">
+<li><h3>Chegou o plim</h3><p>Viu uma que serve pra você? Toca no link do post.</p></li>
+<li><h3>Abre direto na loja</h3><p>No app ou no site da própria loja, já na página do produto.</p></li>
+<li><h3>Confere e compra lá</h3><p>Do jeito de sempre, com o seu cadastro na loja.</p></li>
+</ol>
+<p class="nota">Se o preço mudou, a promo acabou. A próxima chega logo.</p>
+</section>
+
+<section>
+<h2>Dúvidas</h2>
+<div class="duvidas">
+<details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>É seguro?</summary><p>O link abre direto na loja. A gente nunca pede Pix, senha nem código.</p></details>
+<details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>Vai encher meu celular?</summary><p>Pode silenciar o grupo: os posts ficam lá até você olhar. Se não quer perder nenhuma, fixa a conversa no topo.</p></details>
+<details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>E se eu enjoar?</summary><p>Sai quando quiser, sem aviso pra ninguém.</p></details>
 </div>
 </section>
 
-<ul class="regras">
-<li><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg><h3>Só a gente posta</h3><p>Sem corrente, sem bom dia, sem conversa no meio.</p></li>
-<li><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg><h3>Pode silenciar</h3><p>Os posts ficam lá, e você espia quando der.</p></li>
-<li><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg><h3>Saiu, saiu</h3><p>Entra e sai quando quiser.</p></li>
-</ul>
-
-<section class="convite">
-<h2>Conhece alguém que vive mandando print de promoção?</h2>
-<a href="https://wa.me/?text=Olha%20esse%20grupo%20de%20promo%C3%A7%C3%A3o%2C%20%C3%A9%20de%20gra%C3%A7a%3A%20https%3A%2F%2Fpromoplim.github.io">Mandar o convite</a>
+<section class="fim">
+<h2>Bora receber a próxima?</h2>
+<a class="botao" href="whatsapp/">Entrar no grupo do WhatsApp</a>
+<p class="convite">Conhece alguém que vive mandando print de promoção? <a href="https://wa.me/?text=Olha%20esse%20grupo%20de%20promo%C3%A7%C3%A3o%2C%20%C3%A9%20de%20gra%C3%A7a%3A%20https%3A%2F%2Fpromoplim.github.io">Mandar o convite</a></p>
 </section>
 </main>
 </body>
