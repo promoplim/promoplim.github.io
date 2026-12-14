@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PromoPlim | Promos e Ofertas</title>
-<meta name="description" content="Promo boa faz plim. Ofertas com o preço conferido antes de cada post, direto no seu celular. Grátis.">
+<meta name="description" content="Promo boa faz plim. Cada produto tem o preço conferido de novo antes do post, direto no seu celular. Grátis.">
 <meta name="theme-color" content="#ffefb0">
 <meta property="og:title" content="PromoPlim | Promos e Ofertas">
-<meta property="og:description" content="Promo boa faz plim. Ofertas com o preço conferido antes de cada post, direto no seu celular. Grátis.">
+<meta property="og:description" content="Promo boa faz plim. Cada produto tem o preço conferido de novo antes do post, direto no seu celular. Grátis.">
 <meta property="og:image" content="https://promoplim.github.io/icone.jpg?v=2">
 <link rel="icon" href="icone.jpg?v=2">
 <style>
@@ -87,10 +87,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--tinta); outlin
 .topo p { font-weight: 700; line-height: 1.2; }
 .topo small { display: block; font-weight: 400; color: #e3d4ff; }
 .conversa { padding: 18px 12px 16px; }
-.aviso { width: fit-content; margin: 0 auto 14px; padding: 4px 12px; border-radius: 8px; background: #fff5d6; font-size: .8125rem; color: #5b4a2e; }
-.balao { position: relative; margin-left: 8px; padding: 6px 6px 10px; border-radius: 4px 16px 16px; background: #fff; font-size: .9375rem; line-height: 1.4; box-shadow: 0 1px 1px rgb(0 0 0 / .12); }
+.balao { position: relative; margin-left: 8px; padding: 10px 6px 12px; border-radius: 4px 16px 16px; background: #fff; font-size: .9375rem; line-height: 1.4; box-shadow: 0 1px 1px rgb(0 0 0 / .12); }
 .balao::before { content: ""; position: absolute; left: -9px; top: 0; border-top: 12px solid #fff; border-left: 10px solid transparent; }
-.foto { display: grid; place-items: center; aspect-ratio: 16 / 10; margin-bottom: 8px; border-radius: 12px; background: linear-gradient(160deg, #f6eddc, #e7d9bd); font-size: 3.5rem; }
 .balao p { padding: 0 6px; }
 .balao .gancho { font-weight: 700; }
 .balao .titulo { margin: 4px 0; }
@@ -135,6 +133,16 @@ details p { padding: 0 18px 18px 52px; }
   .fim .botao { margin-top: 0; min-width: 340px; }
   .fim .convite { grid-column: 1 / -1; display: flex; gap: 20px; align-items: center; }
 }
+.prova { display: block; color: inherit; text-decoration: none; }
+.fim a:focus-visible { outline-color: var(--creme); }
+.telegram, .fim .convite a { min-height: 44px; }
+.fim .convite a { display: inline-flex; align-items: center; }
+.meio { margin-top: 22px; max-width: 420px; }
+@media (max-width: 859px) {
+  .marca { width: 64px; height: 100px; }
+  .marca img { width: 156px; height: 156px; left: -50px; top: -26px; }
+}
+@media (max-width: 400px) { .botao { font-size: 1.0625rem; gap: 10px; padding-inline: 18px; } }
 @media (prefers-reduced-motion: reduce) { h1 .estrela { animation: none; } .botao, summary .estrela { transition: none; } }
 @media (forced-colors: active) { .botao, .tela, details { border: 2px solid; } }
 </style>
@@ -145,7 +153,7 @@ details p { padding: 0 18px 18px 52px; }
 <header>
 <div class="marca"><img src="icone.jpg?v=2" alt="PromoPlim, promos e ofertas" width="224" height="224"></div>
 <h1>Promo <span class="boa">boa<svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg></span> faz plim.</h1>
-<p class="chamada">Ofertas com o preço conferido antes de cada post, direto no seu celular.</p>
+<p class="chamada">Cada produto tem o preço conferido de novo antes de ir pro grupo. Direto no seu celular.</p>
 <div class="entrar">
 <a class="botao" href="whatsapp/">Entrar no grupo do WhatsApp</a>
 <div class="outro">
@@ -155,33 +163,32 @@ details p { padding: 0 18px 18px 52px; }
 </div>
 </header>
 
-<div class="prova">
+<a class="prova" href="whatsapp/" aria-label="Ver mais posts assim: entrar no grupo do WhatsApp">
 <div class="tela" role="img" aria-label="Exemplo de post no grupo: Cozinha compacta Arizona Glam com 57% de desconto, de R$ 1.294,00 por R$ 559,99, com o link para comprar.">
 <div class="topo"><img src="icone.jpg?v=2" alt="" width="38" height="38"><p>PromoPlim | Promos e Ofertas<small>grupo</small></p></div>
 <div class="conversa">
-<p class="aviso">10 de dezembro</p>
 <div class="balao">
-<div class="foto" aria-hidden="true">🏠</div>
 <p class="gancho">COZINHA COMPACTA ARIZONA GLAM COM 57% DE DESCONTO&nbsp;🏠</p>
 <p class="titulo">✅ <b>Cozinha Compacta Arizona Glam Com Armário E Balcão</b></p>
-<p>💸 De <s>R$ 1.294,00</s> por <b class="valor">R$ 559,99</b> (57% OFF)</p>
+<p>💸 De <s>R$ 1.294,00</s> por <b class="valor">R$ 559,99</b> <span style="white-space:nowrap">(57% OFF)</span></p>
 <p class="link">🛒 <span>Toca aqui pra comprar</span></p>
 </div>
 </div>
 <p class="so-admins">Só os administradores podem mandar mensagens</p>
 </div>
-<p class="legenda">Post de verdade, de 10/12 (no grupo, a foto do produto vem junto). O preço já pode ter mudado.</p>
-</div>
+<p class="legenda">Post de verdade do grupo (lá ele chega com a foto do produto). O preço já pode ter mudado.</p>
+</a>
 </div>
 
 <section>
 <h2>Como aproveitar uma promo</h2>
 <ol class="passos">
 <li><h3>Chegou o plim</h3><p>Viu uma que serve pra você? Toca no link do post.</p></li>
-<li><h3>Abre direto na loja</h3><p>No app ou no site da própria loja, já na página do produto.</p></li>
+<li><h3>Abre direto na loja</h3><p>No app ou no site da própria loja, já na página da promo.</p></li>
 <li><h3>Confere e compra lá</h3><p>Do jeito de sempre, com o seu cadastro na loja.</p></li>
 </ol>
 <p class="nota">Se o preço mudou, a promo acabou. A próxima chega logo.</p>
+<a class="botao meio" href="whatsapp/">Entrar no grupo do WhatsApp</a>
 </section>
 
 <section>
@@ -189,7 +196,7 @@ details p { padding: 0 18px 18px 52px; }
 <div class="duvidas">
 <details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>É seguro?</summary><p>O link abre direto na loja. A gente nunca pede Pix, senha nem código.</p></details>
 <details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>Vai encher meu celular?</summary><p>Pode silenciar o grupo: os posts ficam lá até você olhar. Se não quer perder nenhuma, fixa a conversa no topo.</p></details>
-<details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>E se eu enjoar?</summary><p>Sai quando quiser, sem aviso pra ninguém.</p></details>
+<details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>E se eu enjoar?</summary><p>Sai quando quiser, sem dar satisfação.</p></details>
 </div>
 </section>
 
