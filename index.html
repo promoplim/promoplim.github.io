@@ -105,13 +105,6 @@ h1 .plim { white-space: nowrap; }
 @keyframes chega { from { opacity: 0; transform: translateY(-8px) rotate(-2deg); } }
 figcaption { max-width: 340px; margin-top: 16px; font-size: .875rem; color: var(--t2); }
 
-/* Cena do Canva só no celular: imagem de fundo dentro do @media, então o computador nem baixa o arquivo. */
-.cena { display: none; }
-@media (max-width: 859px) {
-  .cena { display: block; height: 200px; margin: 0 -24px 16px; background: url("cena.jpg") 72% 60% / cover no-repeat;
-    -webkit-mask-image: linear-gradient(transparent, #000 16%, #000 72%, transparent); mask-image: linear-gradient(transparent, #000 16%, #000 72%, transparent); }
-}
-
 /* Seções */
 section { margin-top: 80px; }
 h2 { font-size: clamp(1.75rem, 6vw, 2.25rem); font-weight: 500; line-height: 1.15; letter-spacing: -.02em; }
@@ -132,14 +125,17 @@ summary::after { content: ""; flex: 0 0 18px; height: 18px; background: var(--t3
 details[open] summary::after { transform: rotate(180deg); }
 details p { padding: 0 20px 20px; }
 
-.fim { padding: 40px 24px; border-radius: 20px; background: var(--t1); color: var(--fundo); }
+/* Bloco final: a cena do Canva (lado esquerdo vazio) fica atrás do texto e some no fundo do bloco. */
+.fim { position: relative; overflow: hidden; padding: 40px 24px 216px; border-radius: 20px; background: var(--elevado); box-shadow: inset 0 0 0 1px var(--linha); }
+.fim::after { content: ""; position: absolute; inset: auto 0 0; height: 232px; background: url("cena.jpg") 70% 62% / cover no-repeat;
+  -webkit-mask-image: linear-gradient(transparent, #000 40%); mask-image: linear-gradient(transparent, #000 40%); }
+.fim > * { position: relative; z-index: 1; }
 .fim h2 { max-width: 16ch; }
-.fim .botao { margin-top: 24px; }
-.fim .telegram { color: var(--fundo); text-decoration-color: rgb(255 239 176 / .3); }
-.fim a:focus-visible { outline-color: var(--fundo); }
-.convite { margin-top: 32px; padding-top: 24px; border-top: 1px solid rgb(255 239 176 / .16); color: rgb(255 239 176 / .8); }
-.convite a { display: inline-flex; align-items: center; min-height: 44px; color: var(--fundo); font-weight: 500; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.fim .acoes-fim { max-width: 420px; margin-top: 24px; }
+.convite { max-width: 420px; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--linha); color: var(--t2); }
+.convite a { display: inline-flex; align-items: center; min-height: 44px; color: var(--t1); font-weight: 500; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 
+@media (max-width: 859px) { .fim { padding-inline: 16px; } .fim .botao { font-size: 1rem; padding-inline: 12px; gap: 8px; } }
 @media (max-width: 359px) { .botao { font-size: 1rem; padding-inline: 12px; gap: 8px; } }
 @media (min-width: 860px) {
   main { padding-inline: 32px; }
@@ -149,10 +145,9 @@ details p { padding: 0 20px 20px; }
   section { margin-top: 128px; }
   .passos { grid-template-columns: repeat(3, 1fr); gap: 32px; }
   .duvidas { grid-template-columns: repeat(3, 1fr); align-items: start; }
-  .fim { display: grid; grid-template-columns: 1fr 400px; column-gap: 64px; align-items: center; padding: 64px; }
-  .fim .botao { margin-top: 0; }
-  .fim .acoes-fim { grid-column: 2; grid-row: 1; }
-  .convite { grid-column: 1 / -1; }
+  .fim { min-height: 440px; padding: 64px; display: flex; flex-direction: column; justify-content: center; }
+  .fim::after { inset: 0; height: auto; background-position: right center;
+    -webkit-mask-image: linear-gradient(90deg, transparent 28%, #000 52%); mask-image: linear-gradient(90deg, transparent 28%, #000 52%); }
 }
 @media (prefers-reduced-motion: reduce) { .aviso { animation: none; } .botao, .telegram, summary::after { transition: none; } }
 @media (forced-colors: active) { .botao, .aparelho, details, .aviso { border: 2px solid; } }
@@ -164,7 +159,6 @@ details p { padding: 0 20px 20px; }
 
 <div class="hero">
 <div>
-<div class="cena" role="img" aria-label="Celular com a estrela do plim acesa ao lado de uma sacola de papel e uma caixa de entrega"></div>
 <h1>Promo boa <span class="plim">faz plim<svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg></span></h1>
 <p class="chamada">Promoções de produtos no seu celular, de graça. Antes de cada post de produto, a gente confere o preço de novo na loja.</p>
 <div class="acoes">
