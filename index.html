@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PromoPlim | Promos e Ofertas</title>
-<meta name="description" content="Promo boa faz plim. Cada produto tem o preço conferido de novo antes do post, direto no seu celular. Grátis.">
+<meta name="description" content="Promo boa faz plim. Cada produto tem o preço conferido de novo na loja antes do post. Grátis, direto no seu celular.">
 <meta name="theme-color" content="#ffefb0">
 <meta property="og:title" content="PromoPlim | Promos e Ofertas">
-<meta property="og:description" content="Promo boa faz plim. Cada produto tem o preço conferido de novo antes do post, direto no seu celular. Grátis.">
+<meta property="og:description" content="Promo boa faz plim. Cada produto tem o preço conferido de novo na loja antes do post. Grátis, direto no seu celular.">
 <meta property="og:image" content="https://promoplim.github.io/icone.jpg?v=2">
 <link rel="icon" href="icone.jpg?v=2">
 <style>
@@ -138,6 +138,11 @@ details p { padding: 0 18px 18px 52px; }
 .telegram, .fim .convite a { min-height: 44px; }
 .fim .convite a { display: inline-flex; align-items: center; }
 .meio { margin-top: 22px; max-width: 420px; }
+.meio + .telegram { margin-top: 10px; }
+@media (min-width: 360px) { .botao { white-space: nowrap; } }
+.fim .telegram { display: flex; width: fit-content; margin-top: 10px; color: var(--creme); }
+@media (max-width: 859px) { .fim { padding-inline: 16px; } .fim .botao { padding-inline: 14px; gap: 10px; font-size: clamp(.9375rem, 4.6vw, 1.1875rem); } }
+@media (min-width: 860px) { .fim .telegram { grid-column: 2; justify-self: center; margin-top: 12px; } }
 @media (max-width: 859px) {
   .marca { width: 64px; height: 100px; }
   .marca img { width: 156px; height: 156px; left: -50px; top: -26px; }
@@ -157,7 +162,7 @@ details p { padding: 0 18px 18px 52px; }
 <div class="entrar">
 <a class="botao" href="whatsapp/">Entrar no grupo do WhatsApp</a>
 <div class="outro">
-<p class="gratis">Grátis. Só a gente posta. Sai quando quiser.</p>
+<p class="gratis">Grátis. Só a gente posta, sem conversa no meio.</p>
 <a class="telegram" href="https://t.me/PromoPlim">Prefiro o Telegram</a>
 </div>
 </div>
@@ -176,7 +181,7 @@ details p { padding: 0 18px 18px 52px; }
 </div>
 <p class="so-admins">Só os administradores podem mandar mensagens</p>
 </div>
-<p class="legenda">Post de verdade do grupo (lá ele chega com a foto do produto). O preço já pode ter mudado.</p>
+<p class="legenda">É assim que chega no seu celular, com a foto do produto.</p>
 </a>
 </div>
 
@@ -187,22 +192,24 @@ details p { padding: 0 18px 18px 52px; }
 <li><h3>Abre direto na loja</h3><p>No app ou no site da própria loja, já na página da promo.</p></li>
 <li><h3>Confere e compra lá</h3><p>Do jeito de sempre, com o seu cadastro na loja.</p></li>
 </ol>
-<p class="nota">Se o preço mudou, a promo acabou. A próxima chega logo.</p>
+<p class="nota">Se o preço mudou, a promo acabou. A próxima vem aí.</p>
 <a class="botao meio" href="whatsapp/">Entrar no grupo do WhatsApp</a>
+<a class="telegram" href="https://t.me/PromoPlim">Prefiro o Telegram</a>
 </section>
 
 <section>
 <h2>Dúvidas</h2>
 <div class="duvidas">
 <details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>É seguro?</summary><p>O link abre direto na loja. A gente nunca pede Pix, senha nem código.</p></details>
-<details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>Vai encher meu celular?</summary><p>Pode silenciar o grupo: os posts ficam lá até você olhar. Se não quer perder nenhuma, fixa a conversa no topo.</p></details>
-<details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>E se eu enjoar?</summary><p>Sai quando quiser, sem dar satisfação.</p></details>
+<details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>Vai encher meu celular?</summary><p>Pode silenciar o grupo: os posts ficam lá até você olhar. Se quer ver tudo logo, fixa a conversa no topo.</p></details>
+<details><summary><svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 52.8,41.4 74.7,16.0 57.3,44.7 97.6,34.5 59.0,50.0 89.9,63.0 57.3,55.3 79.4,90.5 52.8,58.6 50.0,92.0 47.2,58.6 20.6,90.5 42.7,55.3 10.1,63.0 41.0,50.0 2.4,34.5 42.7,44.7 25.3,16.0 47.2,41.4"/></svg>Como sei que a promo é boa?</summary><p>Antes de ir pro grupo, o preço do produto é conferido de novo na loja. Se mudou, a promo nem chega.</p></details>
 </div>
 </section>
 
 <section class="fim">
 <h2>Bora receber a próxima?</h2>
 <a class="botao" href="whatsapp/">Entrar no grupo do WhatsApp</a>
+<a class="telegram" href="https://t.me/PromoPlim">Prefiro o Telegram</a>
 <p class="convite">Conhece alguém que vive mandando print de promoção? <a href="https://wa.me/?text=Olha%20esse%20grupo%20de%20promo%C3%A7%C3%A3o%2C%20%C3%A9%20de%20gra%C3%A7a%3A%20https%3A%2F%2Fpromoplim.github.io">Mandar o convite</a></p>
 </section>
 </main>
